@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth selection:text-gray-900 selection:bg-amber-400">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumbo — Leandro Rubio</title>
+    <meta name="description" content="Rumbo es una aplicación web para organizar postulaciones, entrevistas y próximos pasos de búsqueda laboral.">
+    <meta name="theme-color" content="#0D1117">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Rumbo — Leandro Rubio">
+    <meta property="og:description" content="Aplicación full stack para seguir postulaciones, entrevistas y recordatorios de una búsqueda laboral.">
+    <meta property="og:image" content="https://leandrorubio-73456.github.io/portafolio/assets/proyectos/rumbo/inicio.png">
+    <meta property="og:url" content="https://leandrorubio-73456.github.io/portafolio/proyectos/rumbo.html">
+
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="../src/output.css">
+</head>
+
+<body class="bg-gray-900 font-mono text-white max-w-5xl text-lg mx-auto my-8 px-4">
+    <header class="flex flex-wrap justify-between gap-4 pb-10">
+        <a href="../index.html" class="font-bold">leandro<span class="text-amber-400">@</span>portfolio</a>
+        <nav class="flex gap-6 text-gray-400">
+            <a href="../index.html#proyectos" class="hover:text-white hover:underline">cd ../proyectos</a>
+        </nav>
+    </header>
+
+    <main class="flex flex-col gap-12 pb-10">
+        <section class="flex flex-col gap-6">
+            <span class="text-gray-400">$ cat proyectos/04_rumbo/README.md</span>
+            <h1 class="text-3xl sm:text-5xl"><span class="text-amber-400">Rumbo</span> /</h1>
+            <p class="font-sans text-gray-300 max-w-3xl">Aplicación web para organizar postulaciones laborales, entrevistas y próximos pasos. La interfaz React consume una API Laravel que mantiene los datos separados por cuenta.</p>
+            <span class="text-gray-400"># React 19 · Laravel 13 · PHP 8.4 · MySQL · Sanctum · Docker</span>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://job-tracker-web-gamma-six.vercel.app" target="_blank" rel="noopener noreferrer"
+                    class="text-amber-400 border border-amber-400 rounded px-4 py-2 hover:text-amber-300 hover:border-amber-300 transition-colors">$
+                    probar_rumbo ↗</a>
+                <a href="https://github.com/LeandroRubio-73456/job-tracker-web" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-400 border border-gray-600 rounded px-4 py-2 hover:text-white hover:border-white transition-colors">$
+                    ver_frontend ↗</a>
+                <a href="https://github.com/LeandroRubio-73456/job-tracker-api" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-400 border border-gray-600 rounded px-4 py-2 hover:text-white hover:border-white transition-colors">$
+                    ver_api ↗</a>
+            </div>
+        </section>
+
+        <section class="flex flex-col gap-4">
+            <h2 class="text-gray-400">## vista de acceso</h2>
+            <div class="grid gap-4 md:grid-cols-2">
+                <figure class="flex flex-col gap-2">
+                    <a href="../assets/proyectos/rumbo/inicio.png" target="_blank" rel="noopener noreferrer">
+                        <img src="../assets/proyectos/rumbo/inicio.png" width="1440" height="1000"
+                            alt="Pantalla de acceso de Rumbo en escritorio"
+                            class="w-full h-auto rounded border border-gray-600">
+                    </a>
+                    <figcaption class="text-gray-400 text-base">Escritorio.</figcaption>
+                </figure>
+                <figure class="flex flex-col gap-2">
+                    <a href="../assets/proyectos/rumbo/movil.png" target="_blank" rel="noopener noreferrer">
+                        <img src="../assets/proyectos/rumbo/movil.png" width="390" height="844"
+                            alt="Pantalla de acceso de Rumbo en un teléfono"
+                            class="w-1/2 mx-auto h-auto rounded border border-gray-600">
+                    </a>
+                    <figcaption class="text-gray-400 text-base text-center">Móvil.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="flex flex-col gap-4">
+            <h2 class="text-gray-400">## qué resuelve</h2>
+            <div class="font-sans text-gray-300 max-w-3xl flex flex-col gap-4">
+                <p>En una búsqueda laboral, las ofertas, fechas y conversaciones suelen quedar repartidas entre portales, correos y notas. Rumbo reúne el seguimiento en un solo lugar.</p>
+                <p>La persona registra una oportunidad, actualiza su estado y anota el siguiente paso. Así puede revisar su búsqueda sin automatizar postulaciones ni depender de integraciones con portales.</p>
+            </div>
+        </section>
+
+        <section class="flex flex-col gap-4">
+            <h2 class="text-gray-400">## funciones</h2>
+            <ul class="font-sans text-gray-300 max-w-3xl flex flex-col gap-2 list-['>_'] marker:text-amber-400 ps-6">
+                <li>Registro, inicio de sesión y cierre de sesión con tokens de API.</li>
+                <li>Crear, editar, buscar y filtrar postulaciones por estado.</li>
+                <li>Guardar enlace, fechas, notas y hora de entrevista en cada oportunidad.</li>
+                <li>Ver el progreso y los próximos hitos desde un panel.</li>
+                <li>Descargar recordatorios de entrevista como archivos iCalendar (.ics).</li>
+            </ul>
+        </section>
+
+        <section class="flex flex-col gap-4">
+            <h2 class="text-gray-400">## cómo está construido</h2>
+            <dl class="flex flex-col gap-4 max-w-3xl">
+                <div class="p-4 border border-gray-600 rounded">
+                    <dt class="text-amber-400 mb-2">frontend y API independientes</dt>
+                    <dd class="font-sans text-gray-300">React y Vite sirven la interfaz desde Vercel. Laravel expone la API REST desde Railway y persiste los registros en MySQL.</dd>
+                </div>
+                <div class="p-4 border border-gray-600 rounded">
+                    <dt class="text-amber-400 mb-2">datos aislados por cuenta</dt>
+                    <dd class="font-sans text-gray-300">Sanctum autentica las solicitudes. Las consultas y políticas de Laravel limitan cada postulación a su propietario.</dd>
+                </div>
+                <div class="p-4 border border-gray-600 rounded">
+                    <dt class="text-amber-400 mb-2">calendario sin permisos innecesarios</dt>
+                    <dd class="font-sans text-gray-300">La primera versión genera un archivo .ics para importar al calendario elegido; no pide acceso a la cuenta de Google o Microsoft.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="flex flex-col gap-4">
+            <h2 class="text-gray-400">## calidad</h2>
+            <p class="font-sans text-gray-300 max-w-3xl">La API tiene pruebas con Pest y formato con Pint. GitHub Actions verifica el código; el frontend pasa Oxlint y el build de Vite. La API y la web se despliegan de forma independiente.</p>
+        </section>
+
+        <hr class="border-gray-600">
+
+        <nav class="flex flex-col sm:flex-row sm:justify-between gap-4">
+            <a href="tecnosoluciones.html" class="text-gray-400 hover:text-white hover:underline">← 03_tecnosoluciones</a>
+            <a href="elicrochet.html" class="text-gray-400 hover:text-white hover:underline">01_elicrochet-ecommerce →</a>
+        </nav>
+    </main>
+
+    <footer>
+        <p class="text-gray-400 text-center">© 2026 leandro_rubio<span class="text-amber-400 motion-safe:animate-blink">_</span></p>
+    </footer>
+</body>
+
+</html>
